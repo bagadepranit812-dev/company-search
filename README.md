@@ -46,7 +46,7 @@ The dataset includes:
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/bagadepranit812-dev/company-search
 ```
 
 Navigate to the project:
