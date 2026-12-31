@@ -1,3 +1,90 @@
+# CompanyScope – Intelligent Company Search
+
+## About the Project
+
+CompanyScope is an intelligent company search application designed to help users find companies using registered names, previous company names, and company registration numbers.
+
+It supports approximate spelling through fuzzy search and provides filters to narrow down company results.
+
+## Features
+
+- Search companies by current registered name.
+- Search using previous company names.
+- Search using company registration numbers.
+- Fuzzy search for spelling mistakes.
+- Filter companies by state.
+- Filter companies by company status.
+- Display company registration details.
+- Responsive user interface.
+- Pagination for search results.
+
+## Technology Stack
+
+- React.js
+- Vite
+- JavaScript
+- Tailwind CSS
+- Fuse.js
+- PapaParse
+- Lucide React
+
+## Dataset
+
+The application uses a CSV dataset containing 600 fictional company records.
+
+The dataset includes:
+- Company number
+- Company name
+- Previous company name
+- State
+- Incorporation date
+- Company status
+- Paid-up capital
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Navigate to the project:
+
+```bash
+cd company-search
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Live Application
+
+YOUR_VERCEL_DEPLOYMENT_URL
+
+## AI-Assisted Development
+
+Complete AI conversation exports are available in the `ai-chats` directory.
+
+## Author
+
+Pranit Jitendra Bagade
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
