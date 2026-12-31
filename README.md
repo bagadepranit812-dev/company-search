@@ -75,7 +75,7 @@ npm run build
 
 ## Live Application
 
-YOUR_VERCEL_DEPLOYMENT_URL
+company-search-peach.vercel.app
 
 ## AI-Assisted Development
 
